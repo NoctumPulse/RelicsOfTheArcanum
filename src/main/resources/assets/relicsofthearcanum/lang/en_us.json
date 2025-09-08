@@ -1,0 +1,13 @@
+{
+  "itemGroup.relicsofthearcanum": "Example Mod Tab",
+  "block.relicsofthearcanum.example_block": "Example Block",
+  "item.relicsofthearcanum.example_item": "Example Item",
+
+  "relicsofthearcanum.configuration.title": "Relics of the Arcanum Configs",
+  "relicsofthearcanum.configuration.section.relicsofthearcanum.common.toml": "Relics of the Arcanum Configs",
+  "relicsofthearcanum.configuration.section.relicsofthearcanum.common.toml.title": "Relics of the Arcanum Configs",
+  "relicsofthearcanum.configuration.items": "Item List",
+  "relicsofthearcanum.configuration.logDirtBlock": "Log Dirt Block",
+  "relicsofthearcanum.configuration.magicNumberIntroduction": "Magic Number Text",
+  "relicsofthearcanum.configuration.magicNumber": "Magic Number"
+}
